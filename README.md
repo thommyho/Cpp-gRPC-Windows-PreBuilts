@@ -1,6 +1,6 @@
 # Prebuilt binaries gRPC C++ for Windows
 
-### gRPC [v1.84.4](https://github.com/grpc/grpc/releases/tag/v1.84.4)
+### gRPC [v1.84.5](https://github.com/grpc/grpc/releases/tag/v1.84.5)
 
 > **Note**: Prebuilt binaries can be downloaded as zip archives from the [Releases](https://github.com/thommyho/gRPC_windows/releases) page.
 
@@ -18,9 +18,9 @@ ______________________________________________________________________
 
 ##### Releases
 
-| Version                                                                  | Commit                                                                                  | Commit-Date                                                           | Build Configurations                             | Compiler Set | Example |
-| ------------------------------------------------------------------------ | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------- | ------------------------------------------------ | ------------ | ------- |
-| [v1.84.4](https://github.com/thommyho/gRPC_windows/releases/tag/v1.84.4) | [b384384](https://github.com/grpc/grpc/commit/b384384b8153f21c299fca557be8e59b69bd70d1) | Friday, November 20, 2026 🛠️ Debug<br>🚀 Release<br>🔧 RelWithDebInfo | 🆕 MSVC145: x86, x64<br>💻 MSVC143: x86, x64<br> | ✅           |         |
+| Version                                                                  | Commit                                                                                  | Commit-Date                                                            | Build Configurations                             | Compiler Set | Example |
+| ------------------------------------------------------------------------ | --------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- | ------------------------------------------------ | ------------ | ------- |
+| [v1.84.5](https://github.com/thommyho/gRPC_windows/releases/tag/v1.84.5) | [5300a67](https://github.com/grpc/grpc/commit/5300a678483eee863cc9e55361ea13600633efc1) | Tuesday, December 15, 2026 🛠️ Debug<br>🚀 Release<br>🔧 RelWithDebInfo | 🆕 MSVC145: x86, x64<br>💻 MSVC143: x86, x64<br> | ✅           |         |
 
 ______________________________________________________________________
 
