@@ -1,6 +1,6 @@
 # Prebuilt binaries gRPC C++ for Windows
 
-### gRPC [v1.86.0](https://github.com/grpc/grpc/releases/tag/v1.86.0)
+### gRPC [v1.86.1](https://github.com/grpc/grpc/releases/tag/v1.86.1)
 
 > **Note**: Prebuilt binaries can be downloaded as zip archives from the [Releases](https://github.com/thommyho/gRPC_windows/releases) page.
 
@@ -20,7 +20,7 @@ ______________________________________________________________________
 
 | Version                                                                  | Commit                                                                                  | Commit-Date                                                           | Build Configurations                             | Compiler Set | Example |
 | ------------------------------------------------------------------------ | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------- | ------------------------------------------------ | ------------ | ------- |
-| [v1.86.0](https://github.com/thommyho/gRPC_windows/releases/tag/v1.86.0) | [a7de769](https://github.com/grpc/grpc/commit/a7de7690dfd1a3d94cf77d36399b18f35cf94052) | Monday, November 30, 2026 🛠️ Debug<br>🚀 Release<br>🔧 RelWithDebInfo | 🆕 MSVC145: x86, x64<br>💻 MSVC143: x86, x64<br> | ✅           |         |
+| [v1.86.1](https://github.com/thommyho/gRPC_windows/releases/tag/v1.86.1) | [a06dd0e](https://github.com/grpc/grpc/commit/a06dd0e97b42bebc077fb49c369bffe8308c578e) | Monday, December 14, 2026 🛠️ Debug<br>🚀 Release<br>🔧 RelWithDebInfo | 🆕 MSVC145: x86, x64<br>💻 MSVC143: x86, x64<br> | ✅           |         |
 
 ______________________________________________________________________
 
