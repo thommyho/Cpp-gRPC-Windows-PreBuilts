@@ -4,9 +4,9 @@
 
 Prebuilt binaries for gRPC C++ are available for:
 
-- **Stable build**: [v1.86.0](https://github.com/grpc/grpc/releases/tag/v1.86.0)
+- **Stable build**: [v1.86.1](https://github.com/grpc/grpc/releases/tag/v1.86.1)
 
-Visit the release page to download the binaries ➡️ [here](https://github.com/thommyho/gRPC_windows/releases/v1.86.0) ⬅️.
+Visit the release page to download the binaries ➡️ [here](https://github.com/thommyho/gRPC_windows/releases/v1.86.1) ⬅️.
 
 > [!IMPORTANT]
 > gRPC C++ **v1.47.0** is the first release requiring C++14.
@@ -52,8 +52,8 @@ ______________________________________________________________________
 
 | Version                                                                  | Build-Info                                                                   | Build Configurations                         | Compiler Set                                                          | Example |
 |--------------------------------------------------------------------------|------------------------------------------------------------------------------|----------------------------------------------|-----------------------------------------------------------------------|---------|
-| [v1.86.0](https://github.com/thommyho/gRPC_windows/releases/tag/v1.86.0) | [a7de769](https://github.com/grpc/grpc/commit/a7de7690dfd1a3d94cf77d36399b18f35cf94052) | Monday, November 30, 2026 🛠️ Debug<br>🚀 Release<br>🔧 RelWithDebInfo | 🆕 MSVC145: x86, x64<br>💻 MSVC143: x86, x64<br> | ✅           |         |
-| [v1.84.4](https://github.com/thommyho/gRPC_windows/releases/tag/v1.84.4) | [Build Info](https://github.com/thommyho/gRPC_windows_prebuilt/tree/v1.84.4) | 🛠️ Debug<br>🚀 Release<br>🔧 RelWithDebInfo | 💻 MSVC143: x86, x64<br>🖥️ MSVC142: x86, x64<br>                      | ✅       |
+| [v1.86.1](https://github.com/thommyho/gRPC_windows/releases/tag/v1.86.1) | [Build Info](https://github.com/thommyho/gRPC_windows_prebuilt/tree/v1.86.1) | 🛠️ Debug<br>🚀 Release<br>🔧 RelWithDebInfo | 💻 MSVC143: x86, x64<br>🖥️ MSVC142: x86, x64<br>                      | ✅       |
+| [v1.85.5](https://github.com/thommyho/gRPC_windows/releases/tag/v1.85.5) | [Build Info](https://github.com/thommyho/gRPC_windows_prebuilt/tree/v1.85.5) | 🛠️ Debug<br>🚀 Release<br>🔧 RelWithDebInfo | 💻 MSVC143: x86, x64<br>🖥️ MSVC142: x86, x64<br>                      | ✅       |
 | [v1.46.7](https://github.com/thommyho/gRPC_windows/releases/tag/v1.46.7) | [Build Info](https://github.com/thommyho/gRPC_windows_prebuilt/tree/v1.46.7) | 🛠️ Debug<br>🚀 Release<br>🔧 RelWithDebInfo | 💻 MSVC143: x86, x64<br>🖥️ MSVC142: x86, x64<br>🔲 MSVC141: x86, x64 | ✅       |
 
 > [!TIP]
@@ -64,11 +64,13 @@ ______________________________________________________________________
 
 | Version                                                                  | Build-Info                                                                   | Build Configurations                         | Compiler Set                                      | Example |
 |--------------------------------------------------------------------------|------------------------------------------------------------------------------|----------------------------------------------|---------------------------------------------------|---------|
+| [v1.86.0](https://github.com/thommyho/gRPC_windows/releases/tag/v1.86.0) | [Build Info](https://github.com/thommyho/gRPC_windows_prebuilt/tree/v1.86.0) | 🛠️ Debug<br>🚀 Release<br>🔧 RelWithDebInfo | 🆕 MSVC145: x86, x64<br>💻 MSVC143: x86, x64<br>  | ✅       |
 | [v1.85.4](https://github.com/thommyho/gRPC_windows/releases/tag/v1.85.4) | [Build Info](https://github.com/thommyho/gRPC_windows_prebuilt/tree/v1.85.4) | 🛠️ Debug<br>🚀 Release<br>🔧 RelWithDebInfo | 🆕 MSVC145: x86, x64<br>💻 MSVC143: x86, x64<br>  | ✅       |
 | [v1.85.3](https://github.com/thommyho/gRPC_windows/releases/tag/v1.85.3) | [Build Info](https://github.com/thommyho/gRPC_windows_prebuilt/tree/v1.85.3) | 🛠️ Debug<br>🚀 Release<br>🔧 RelWithDebInfo | 🆕 MSVC145: x86, x64<br>💻 MSVC143: x86, x64<br>  | ✅       |
 | [v1.85.2](https://github.com/thommyho/gRPC_windows/releases/tag/v1.85.2) | [Build Info](https://github.com/thommyho/gRPC_windows_prebuilt/tree/v1.85.2) | 🛠️ Debug<br>🚀 Release<br>🔧 RelWithDebInfo | 🆕 MSVC145: x86, x64<br>💻 MSVC143: x86, x64<br>  | ✅       |
 | [v1.85.1](https://github.com/thommyho/gRPC_windows/releases/tag/v1.85.1) | [Build Info](https://github.com/thommyho/gRPC_windows_prebuilt/tree/v1.85.1) | 🛠️ Debug<br>🚀 Release<br>🔧 RelWithDebInfo | 🆕 MSVC145: x86, x64<br>💻 MSVC143: x86, x64<br>  | ✅       |
 | [v1.85.0](https://github.com/thommyho/gRPC_windows/releases/tag/v1.85.0) | [Build Info](https://github.com/thommyho/gRPC_windows_prebuilt/tree/v1.85.0) | 🛠️ Debug<br>🚀 Release<br>🔧 RelWithDebInfo | 🆕 MSVC145: x86, x64<br>💻 MSVC143: x86, x64<br>  | ✅       |
+| [v1.84.5](https://github.com/thommyho/gRPC_windows/releases/tag/v1.84.5) | [Build Info](https://github.com/thommyho/gRPC_windows_prebuilt/tree/v1.84.5) | 🛠️ Debug<br>🚀 Release<br>🔧 RelWithDebInfo | 💻 MSVC143: x86, x64<br>🖥️ MSVC142: x86, x64<br> | ✅       |
 | [v1.84.4](https://github.com/thommyho/gRPC_windows/releases/tag/v1.84.4) | [Build Info](https://github.com/thommyho/gRPC_windows_prebuilt/tree/v1.84.4) | 🛠️ Debug<br>🚀 Release<br>🔧 RelWithDebInfo | 💻 MSVC143: x86, x64<br>🖥️ MSVC142: x86, x64<br> | ✅       |
 | [v1.84.3](https://github.com/thommyho/gRPC_windows/releases/tag/v1.84.3) | [Build Info](https://github.com/thommyho/gRPC_windows_prebuilt/tree/v1.84.3) | 🛠️ Debug<br>🚀 Release<br>🔧 RelWithDebInfo | 💻 MSVC143: x86, x64<br>🖥️ MSVC142: x86, x64<br> | ✅       |
 | [v1.84.2](https://github.com/thommyho/gRPC_windows/releases/tag/v1.84.2) | [Build Info](https://github.com/thommyho/gRPC_windows_prebuilt/tree/v1.84.2) | 🛠️ Debug<br>🚀 Release<br>🔧 RelWithDebInfo | 💻 MSVC143: x86, x64<br>🖥️ MSVC142: x86, x64<br> | ✅       |
